@@ -1,0 +1,30 @@
+Column,Missing Values,Missing Percentage
+Station ID,0,0.0
+State,0,0.0
+City,0,0.0
+Station Name,0,0.0
+Timestamp,0,0.0
+PM2.5 (µg/m³),65627,18.21
+PM10 (µg/m³),68666,19.05
+NO (µg/m³),67927,18.84
+NO2 (µg/m³),65287,18.11
+NOx (ppb),61385,17.03
+NH3 (µg/m³),92164,25.57
+SO2 (µg/m³),75499,20.94
+CO (mg/m³),64961,18.02
+Ozone (µg/m³),73269,20.33
+Benzene (µg/m³),100659,27.92
+Toluene (µg/m³),144774,40.16
+Xylene (µg/m³),291911,80.98
+O Xylene (µg/m³),360487,100.0
+Eth-Benzene (µg/m³),178023,49.38
+MP-Xylene (µg/m³),178655,49.56
+AT (°C),127924,35.49
+RH (%),100461,27.87
+WS (m/s),100068,27.76
+WD (deg),97155,26.95
+RF (mm),126863,35.19
+TOT-RF (mm),36101,10.01
+SR (W/mt2),118706,32.93
+BP (mmHg),241137,66.89
+VWS (m/s),324944,90.14
