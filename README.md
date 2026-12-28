@@ -1,67 +1,96 @@
-# india-cpcb-aqi
+# 🇮🇳 India Air Quality Analysis & Visualization
 
-Dataset of 15-minutely air quality and hourly AQI measurements in India. Sourced from the [Central Pollution Control Board (CPCB) Data Repository](https://airquality.cpcb.gov.in/ccr/#/caaqm-dashboard-all/caaqm-landing/caaqm-data-repository) and [Central Pollution Control Board (CPCB) AQI Repository](https://airquality.cpcb.gov.in/ccr/#/caaqm-dashboard-all/caaqm-landing/aqi-repository).
+## 📌 Project Overview
 
-Explore a subset of the 15-minutely, station-level air quality measurements dataset [here](https://hyparam.github.io/demos/hyparquet/?key=https%3A%2F%2Fraw.githubusercontent.com%2FVonter%2Findia-cpcb-aqi%2Fmain%2Fdata%2Flatest-air-quality.parquet).
+This project focuses on analyzing and visualizing India's air quality data using Python and Streamlit. It transforms raw air quality observations into meaningful insights through data cleaning, exploratory data analysis (EDA), statistical analysis, and interactive visualizations.
 
-Explore the hourly, station-level AQI measurements dataset [here](https://hyparam.github.io/demos/hyparquet/?key=https%3A%2F%2Fraw.githubusercontent.com%2FVonter%2Findia-cpcb-aqi%2Fmain%2Fdata%2Fcpcb-aqi.parquet).
+The project aims to make air quality information easier to explore and understand.
 
-## Data
+## 🎯 Objectives
 
-* The data for 15-minute interval, station-level air quality measurements is available as Parquet and compressed CSV files on the [Releases](https://github.com/Vonter/india-cpcb-aqi/releases) page.
-* [cpcb-aqi.csv.gz](data/cpcb-aqi.csv.gz): Hourly, station-level AQI measurements, as compressed CSV file.
-* [cpcb-aqi.parquet](data/cpcb-aqi.parquet): Hourly, station-level AQI measurements, as Parquet file.
+- Analyze air quality data across different locations in India.
+- Perform data cleaning and preprocessing.
+- Explore trends and patterns in Air Quality Index (AQI).
+- Analyze pollutant distributions and relationships.
+- Develop an interactive dashboard using Streamlit.
+- Present data-driven insights through visualizations.
 
-For more details, refer to the [DATA.md](DATA.md).
+## 🛠️ Technologies Used
 
-## Visualizations
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn, Plotly
+- **Dashboard:** Streamlit
+- **Development Environment:** VS Code
 
-#### AQI at IGI Airport, Delhi
+## 📊 Key Analysis Areas
 
-![](viz/igi.png)
+- Air Quality Index (AQI) analysis
+- State-wise and city-wise comparisons
+- Pollutant distribution analysis
+- Temporal trends and patterns
+- Correlation analysis
+- Interactive data visualization
 
-## Scripts
+## 📁 Project Structure
 
-- [fetch.py](fetch.py) Fetches the CSV files containing 15-minutely air quality data and hourly AQI data
-- [parse.py](parse.py): Parses the CSV files to generate the Parquet and compressed CSV dataset
-
-## License
-
-This india-cpcb-aqi dataset is made available under the Open Database License: http://opendatacommons.org/licenses/odbl/1.0/. 
-Some individual contents of the database are under copyright by CPCB.
-
-You are free:
-
-* **To share**: To copy, distribute and use the database.
-* **To create**: To produce works from the database.
-* **To adapt**: To modify, transform and build upon the database.
-
-As long as you:
-
-* **Attribute**: You must attribute any public use of the database, or works produced from the database, in the manner specified in the ODbL. For any use or redistribution of the database, or works produced from it, you must make clear to others the license of the database and keep intact any notices on the original database.
-* **Share-Alike**: If you publicly use any adapted version of this database, or works produced from an adapted database, you must also offer that adapted database under the ODbL.
-* **Keep open**: If you redistribute the database, or an adapted version of it, then you may use technological measures that restrict the work (such as DRM) as long as you also redistribute a version without such measures.
-
-## Generating
-
-Ensure that `python` and the required dependencies in `requirements.txt` are installed.
-
-```
-# Fetch the CSV files
-python fetch.py
-
-# Parse the CSV files
-python parse.py
+```text
+india-cpcb-aqi-analysis/
+├── data/
+├── viz/
+├── app.py
+├── visualization.py
+├── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
-## TODO
+*Update the structure above to match the actual files in the repository.*
 
-- Interactive visualization website
+## ⚙️ Installation & Setup
 
-## Credits
+1. Clone the repository:
 
-- [CPCB](https://airquality.cpcb.gov.in/ccr/#/caaqm-dashboard-all/caaqm-landing/aqi-repository)
+```bash
+git clone https://github.com/anjalipawar004/india-cpcb-aqi-analysis.git
+```
 
-## AI Declaration
+2. Navigate to the project directory:
 
-Components of this repository, including code and documentation, were written with assistance from Claude AI.
+```bash
+cd india-cpcb-aqi-analysis
+```
+
+3. Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+4. Activate the environment (Windows):
+
+```bash
+.venv\Scripts\activate
+```
+
+5. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+6. Run the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
+*Ensure your required dataset is available locally before running the application.*
+
+## 👩‍💻 Author
+
+**Anjali Pawar**
+
+Data Analytics | Python | SQL | Power BI | Streamlit
+
+GitHub: [anjalipawar004](https://github.com/anjalipawar004)
